@@ -32,8 +32,7 @@ import static com.fancy.taxiagent.config.ChatProperties.CLASSIFIER_USER_PROMPT;
 @Slf4j
 public class ChatServiceImpl implements ChatService {
     private static final String ROUTER_DEFAULT_MODEL = "qwen-plus-2025-12-01";
-    private static final String CLASSIFIER_MODEL = "qwen3-max-preview";
-
+    private static final String CLASSIFIER_MODEL = "qwen-plus";
     /**
      * 单轮对话在分类缓存 key 中的上下文标记
      * <p>
